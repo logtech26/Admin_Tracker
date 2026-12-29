@@ -1,5 +1,50 @@
 @API_HostAddress = http://localhost:5079
 
+### Get all tasks
+GET {{API_HostAddress}}/api/tasks
+Accept: application/json
+
+### Get a task by ID
+GET {{API_HostAddress}}/api/tasks/1
+Accept: application/json
+
+### Get a task that does not exist
+GET {{API_HostAddress}}/api/tasks/9999
+Accept: application/json
+
+### Create a task
+POST {{API_HostAddress}}/api/tasks
+Content-Type: application/json
+
+{
+  "name": "Prepare quarterly planning workshop",
+  "project": "Operations",
+  "assignee": "Jordan Davis",
+  "dueDate": "2027-02-01T00:00:00Z",
+  "status": "Not started",
+  "progress": 0
+}
+
+### Update a task
+PUT {{API_HostAddress}}/api/tasks/1
+Content-Type: application/json
+
+{
+  "name": "Finalize Q1 product launch plan",
+  "project": "Product",
+  "assignee": "Olivia Rhye",
+  "dueDate": "2027-01-08T00:00:00Z",
+  "status": "In progress",
+  "progress": 80
+}
+
+### Delete a task
+DELETE {{API_HostAddress}}/api/tasks/1
+
+### Delete a task that does not exist
+DELETE {{API_HostAddress}}/api/tasks/9999
+
+### Existing weather forecast endpoint
 GET {{API_HostAddress}}/weatherforecast/
 Accept: application/json
 
