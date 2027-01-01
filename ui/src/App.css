@@ -485,37 +485,24 @@
 }
 
 .weekly-chart {
-  display: flex;
-  height: 102px;
-  align-items: flex-end;
-  justify-content: space-around;
-  gap: 15px;
   padding: 14px 10px 0;
 }
 
-.chart-column {
-  display: flex;
-  width: 30px;
-  height: 100%;
-  flex-direction: column;
-  align-items: center;
-  justify-content: flex-end;
-  gap: 6px;
+.task-status-chart {
+  display: grid;
+  gap: 12px;
+  margin-top: 18px;
 }
 
-.chart-bar {
-  width: 19px;
-  min-height: 5px;
-  border-radius: 5px 5px 2px 2px;
-  background: #dfe2ff;
+.status-chart-row .MuiTypography-caption:first-child {
+  width: 90px;
+  color: #596277;
+  font-size: 10px;
 }
 
-.chart-bar-highlight {
-  background: #5b52e8;
-}
-
-.chart-column .MuiTypography-caption {
-  font-size: 9px;
+.status-chart-row .MuiTypography-caption:last-child {
+  width: 20px;
+  text-align: right;
 }
 
 .team-avatars {
